@@ -1,21 +1,62 @@
 {
   "name": "@saco/pinia",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
+  "version": "3.0.4",
+  "description": "Pinia wrapper for saco",
+  "author": "seawavew",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://github.com/SeaWaveW/saco-pinia#readme",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/SeaWaveW/saco-pinia.git"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
   "bugs": {
     "url": "https://github.com/SeaWaveW/saco-pinia/issues"
   },
-  "homepage": "https://github.com/SeaWaveW/saco-pinia#readme"
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "saco",
+    "pinia",
+    "vue",
+    "store"
+  ],
+  "main": "./lib/index.cjs",
+  "module": "./es/index.mjs",
+  "types": "./es/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./es/index.d.ts",
+      "import": "./es/index.mjs",
+      "require": "./lib/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "es",
+    "lib",
+    "README.md"
+  ],
+  "sideEffects": false,
+  "dependencies": {
+    "pinia": "^3.0.4",
+    "pinia-plugin-persistedstate": "^4.7.1"
+  },
+  "peerDependencies": {
+    "vue": ">=3.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.2",
+    "typescript": "~5.9.3",
+    "vite": "^6.3.5",
+    "vite-plugin-dts": "^4.5.4",
+    "vue": "^3.5.0"
+  },
+  "scripts": {
+    "build": "vite build",
+    "build:check": "tsc --noEmit -p tsconfig.json",
+    "dev": "vite build --watch",
+    "prepublishOnly": "pnpm run build"
+  }
 }

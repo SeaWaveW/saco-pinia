@@ -1,0 +1,3 @@
+# 单包仓库；pnpm 11 构建脚本白名单放这里
+allowBuilds:
+  esbuild: true
