@@ -37,7 +37,7 @@ export default defineConfig({
             formats: ['es', 'cjs'],
         },
         rollupOptions: {
-            external: ['pinia', 'vue'],
+            external: ['pinia', 'vue', 'pinia-plugin-persistedstate'],
             output: [
                 {
                     format: 'es',

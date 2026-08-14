@@ -1,6 +1,6 @@
 {
   "name": "@saco/pinia",
-  "version": "3.0.4",
+  "version": "3.0.40",
   "description": "Pinia wrapper for saco",
   "author": "seawavew",
   "license": "MIT",
