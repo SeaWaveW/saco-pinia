@@ -1,6 +1,6 @@
 {
   "name": "@saco/pinia",
-  "version": "3.0.40",
+  "version": "3.0.401",
   "description": "Pinia wrapper for saco",
   "author": "seawavew",
   "license": "MIT",
@@ -28,8 +28,14 @@
   "exports": {
     ".": {
       "types": "./es/index.d.ts",
-      "import": "./es/index.mjs",
-      "require": "./lib/index.cjs"
+      "import": {
+        "types": "./es/index.d.ts",
+        "default": "./es/index.mjs"
+      },
+      "require": {
+        "types": "./es/index.d.ts",
+        "default": "./lib/index.cjs"
+      }
     },
     "./package.json": "./package.json"
   },
